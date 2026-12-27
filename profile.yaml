@@ -1,0 +1,42 @@
+schema: ai-profile/1
+updated: "2026-12-27"
+studio:
+  name: Luma Orbit
+  description: Lightweight indie web games, utilities, and focused iOS apps.
+  website: https://orbit.limingyue.cloud/
+  github: https://github.com/luma-orbit
+  llms_txt: https://orbit.limingyue.cloud/llms.txt
+products:
+  - id: xiangqi
+    name: "中国象棋 · 适老清雅版"
+    type: web-app
+    platform: [web, mobile-web]
+    languages: [zh-Hans]
+    status: live
+    url: https://orbit.limingyue.cloud/xiangqi/
+    repo: https://github.com/luma-orbit/xiangqi
+    hosting: github-pages
+    summary: Accessible Chinese chess web app with large typography, single-screen mobile controls, undo/hint actions, AI, and local 2-player mode.
+  - id: jieqi
+    name: "中国象棋 · 揭棋"
+    type: web-app
+    platform: [web, mobile-web]
+    languages: [zh-Hans]
+    status: live
+    url: https://orbit.limingyue.cloud/jieqi/
+    repo: https://github.com/luma-orbit/jieqi
+    hosting: github-pages
+    summary: Hidden-piece Chinese chess web app with carved wooden backs, grouped captured-piece trays, expected-value AI, and local 2-player mode.
+  - id: kegel-groove
+    name: KegelGroove
+    localized_name:
+      zh-Hans: "凯格尔律动"
+    type: ios-app
+    platform: [iOS]
+    languages: [en, zh-Hans]
+    status: pre-launch
+    version: "1.0.0"
+    bundle_id: com.lumaorbit.kegelgroove
+    repo_visibility: private
+    distribution: app-store-global-excl-cn-eu
+    summary: Rhythm-guided pelvic floor / Kegel trainer with 10 chapters (30 stages), 5 procedural music genres, OLED blind-practice mode, and bilingual EN/zh-Hans UI.

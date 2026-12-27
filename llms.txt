@@ -1,0 +1,20 @@
+# Luma Orbit
+
+> Lightweight indie utilities, browser games, and focused iOS apps built by Luma Orbit.
+
+- Studio site: https://orbit.limingyue.cloud/
+- GitHub organization: https://github.com/luma-orbit
+- Structured profile (YAML): https://orbit.limingyue.cloud/profile.yaml
+
+## Web Apps (GitHub Pages)
+
+- [中国象棋 · 适老清雅版 (Xiangqi)](https://orbit.limingyue.cloud/xiangqi/): Accessible, zero-scroll mobile Chinese chess web app with undo/hint controls, casual AI, and local 2-player mode. Source: https://github.com/luma-orbit/xiangqi
+- [中国象棋 · 揭棋 (Jieqi)](https://orbit.limingyue.cloud/jieqi/): Hidden-piece Chinese chess web app with engraved wooden pieces, captured-piece trays, fair expected-value AI, and local 2-player mode. Source: https://github.com/luma-orbit/jieqi
+
+## iOS Apps
+
+- **KegelGroove (凯格尔律动)**: Native SwiftUI rhythm-guided pelvic floor / Kegel trainer with 30 stages across 10 chapters, 5 procedural music genres, dark blind-practice mode, and bilingual EN / zh-Hans support. Status: v1.0.0 prepared for global App Store submission (excluding China mainland & EU). Source repository is private (`luma-orbit/kegel-groove`).
+
+## Notes
+
+- All web apps above run purely client-side with zero account requirement and are hosted on GitHub Pages under `orbit.limingyue.cloud`.
