@@ -11,6 +11,7 @@
 
 | 项目 | 简介 | 在线地址 | 仓库 |
 | --- | --- | --- | --- |
+| **中国象棋 · 适老清雅版** | 大字护眼木纹棋盘、手机单屏零滚动、悔棋提示直达、休闲人机与双人同屏 | [orbit.limingyue.cloud/xiangqi/](https://orbit.limingyue.cloud/xiangqi/) | [luma-orbit/xiangqi](https://github.com/luma-orbit/xiangqi) |
 | **中国象棋 · 揭棋** | 零依赖 SVG 木纹揭棋 Web App，含无字木质背面、桌面明暗吃子盘、公平期望值 AI 与双人同屏 | [orbit.limingyue.cloud/jieqi/](https://orbit.limingyue.cloud/jieqi/) | [luma-orbit/jieqi](https://github.com/luma-orbit/jieqi) |
 
 ## 新增项目方式（GitHub Pages 多 Path 自动挂载）
