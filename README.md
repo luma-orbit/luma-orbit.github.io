@@ -2,6 +2,23 @@
 
 轻量独立小应用与网页游戏集合，托管于 **GitHub Pages**，统一绑定自定义域名 [**https://orbit.limingyue.cloud/**](https://orbit.limingyue.cloud/)（强制 HTTPS）。
 
+## 运行效果
+
+<table>
+  <tr>
+    <th align="center">桌面端（横屏）</th>
+    <th align="center">移动端（竖屏）</th>
+  </tr>
+  <tr>
+    <td align="center" width="72%">
+      <img src="./docs/screenshot-desktop.png" alt="Luma Orbit 桌面端主站预览" width="100%" />
+    </td>
+    <td align="center" width="28%">
+      <img src="./docs/screenshot-mobile.png" alt="Luma Orbit 移动端主站预览" width="240" />
+    </td>
+  </tr>
+</table>
+
 ## 在线项目
 
 | 项目 | 简介 | 在线地址 | 仓库 |
